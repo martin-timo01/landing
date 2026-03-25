@@ -1,0 +1,28 @@
+.container {  
+  margin: 80px auto;
+  padding: 0px 0px;
+}
+
+.container-cards {
+  display:flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.container-shop {
+  margin-top:70px;
+  font-size: 34px;
+  text-align:center;
+  font-weight:bold;
+  color: rgb(85, 107, 47);
+}
+
+@media (max-width: 960px) {
+	.container{
+		width:700px;
+	}
+}
+
+}

@@ -1,0 +1,23 @@
+.avatar-card {
+	display:flex;
+	align-items:center
+	background: white;
+	border-radius:10px;
+	box-shadow: 0px 10px 30px rgb(0,0,0,0.2);
+	width:350px;
+	padding: 30px;
+	margin:50px auto;
+
+}
+
+.avatar-card img {
+	width:150px;
+	height:150px;
+	border-radius:50%;
+}
+
+.avatar-card h2 {
+	text-align: center;
+	padding-top:20px;
+	color: rgb(85, 107, 47);
+}
